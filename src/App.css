@@ -1,38 +1,113 @@
-.App {
-  text-align: center;
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1{
+    font-size: 1.3rem;
+    color: #ffffff;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+body{
+    display: grid;
+    place-items: center;
+    height: 50vh;
+    text-align: center;
+    background-image: url("./components/background.png");
+}
+.container{
+    padding: 0.5rem;
+    width: 100%;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/*Parte Adicionar Tarefa*/
+.adicionarTarefas{
+    margin-top: 0.5rem;
+    display: flex;
+    
+}
+.localTarefa{
+color: #ffffff;
+background-color: #2c2c2c;
+font-size: 1rem;
+width: 60%;
+height: 3vh;
+border-right: none;
+border-radius: 8px 0 0 8px;
+}
+.botaoEnviar{
+    color: #8bf791;
+    background-color: #008000;
+    border: none;
+    border-radius: 0 8px 8px 0;
+    border-left: none;
 }
 
-.App-link {
-  color: #61dafb;
+/*Parte de Excluir a tarefa*/
+
+.aTarefa{
+    color: #ffffff;
+    border-radius: 1rem;
+    background-color: #2c2c2c;
+    font-size: 2rem;
+    padding: 1rem;
+    list-style: none;
+    margin-top: 1rem;
+}
+.botaoExcluir{
+    margin-left: 1rem;
+    padding: 5px;
+    color: #ffffff;
+    background-color: #ff0000;
+    border: none;
+    border-radius: 5px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+@media screen and (min-width:768px) {
+    h1{
+        font-size: 2rem;
+    }
+}
+
+@media screen and (max-width:1024px) {
+    h1{
+        font-size: 3rem;
+    }
+
+    .botaoEnviar{
+        width: 20%;
+        font-size: 1.4rem;
+    }
+    .botaoExcluir{
+        width: 20%;
+        font-size: 1.4rem;
+    }
+}
+
+@media screen and (min-width:1440px) {
+    h1{
+        font-size: 5rem;
+    }
+
+        .localTarefa{
+            font-size: 3rem;
+            padding: 1.7rem;
+            height: 4vh;
+        }
+
+    .aTarefa{
+        font-size: 3rem;
+       
+    }
+
+    .botaoEnviar{
+        width: 40%;
+        font-size: 1.8rem;
+    }
+    .botaoExcluir{
+        width: 30%;
+        font-size: 1.8rem;
+         margin-left: 10rem;
+    }
 }
